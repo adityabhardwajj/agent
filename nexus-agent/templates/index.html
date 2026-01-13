@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Agent GPT</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-brain"></i>
+                <h1>Nexus Agent GPT</h1>
+            </div>
+            <p>Self-Evolving AI Hypothesis Generator</p>
+        </header>
+
+        <main>
+            <section class="chat-section">
+                <div class="chat-container">
+                    <div id="chat-messages" class="chat-messages">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>Hello! I'm your Nexus Agent. Enter a goal or domain to generate innovative hypotheses and develop new technologies.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-container">
+                        <input type="text" id="goal-input" placeholder="Enter your goal or domain (e.g., 'AI algorithms', 'quantum computing')..." class="chat-input">
+                        <button id="generate-btn" class="btn btn-primary">
+                            <i class="fas fa-magic"></i> Generate
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="hypotheses-section" id="hypotheses-section" style="display: none;">
+                <h2><i class="fas fa-lightbulb"></i> Generated Hypotheses</h2>
+                <div id="hypotheses-list" class="hypotheses-list"></div>
+                <div class="hypothesis-actions">
+                    <button id="select-hypothesis-btn" class="btn btn-success" disabled>
+                        <i class="fas fa-check"></i> Develop Selected
+                    </button>
+                    <button id="evolve-hypothesis-btn" class="btn btn-warning" disabled>
+                        <i class="fas fa-evolution"></i> Evolve
+                    </button>
+                </div>
+            </section>
+
+            <section class="progress-section" id="progress-section" style="display: none;">
+                <h2><i class="fas fa-cogs"></i> Development Progress</h2>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div id="progress-text" class="progress-text">Initializing...</div>
+                </div>
+                <div id="development-log" class="development-log"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Nexus Agent - Powered by Self-Evolving AI</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
